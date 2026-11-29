@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL } from "../lib/site";
 
 /** Pages indexables du site vitrine. Les pages de vente encore statiques
  *  (/public/*.html) et le quiz sont volontairement exclus (contenu géré côté

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { EXTERNAL } from "@/lib/links";
@@ -32,11 +33,7 @@ import {
   TemoignageHero,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "THE PLACE to be · Le Guide d’Exploration de ton Environnement HD | La vie en HD",
-  description:
-    "Découvre ton Environnement idéal en Human Design, et apprends à reconnaître les espaces qui soutiennent naturellement ton corps, ton énergie & ton bien-être.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/the-place-to-be");
 
 /**
  * Couleur et forme propres à The Place to be : un vert tendre, pour les lieux

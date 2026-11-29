@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { EXTERNAL } from "@/lib/links";
 import { FaqSection } from "@/components/sections/FaqSection";
@@ -29,11 +30,7 @@ import {
   TemoignageHero,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "Blooming — Ta Fleur de Talents Innés™ | La vie en HD",
-  description:
-    "Révèle tes talents innés et ta zone de génie grâce à une analyse croisée de ton Human Design, ta Numérologie et tes Gene Keys.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/blooming");
 
 /** Bon de commande systeme.io — destination de tous les CTA d’achat. */
 const COMMANDE = EXTERNAL.commande.fleurDeTalents;

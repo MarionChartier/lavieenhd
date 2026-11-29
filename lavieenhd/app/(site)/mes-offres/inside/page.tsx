@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { EXTERNAL } from "@/lib/links";
@@ -28,11 +29,7 @@ import {
   TemoignageHero,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "INSIDE · Le Guide d’Immersion dans ton Design Unique | La vie en HD",
-  description:
-    "Un Guide personnalisé + 1h de coaching individuel pour décrypter les bases de TON Human Design, et poser les premières pierres d’une vraie connaissance de toi.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/inside");
 
 /** Bon de commande systeme.io — destination de tous les CTA d’achat. */
 const COMMANDE = EXTERNAL.commande.insideClub;

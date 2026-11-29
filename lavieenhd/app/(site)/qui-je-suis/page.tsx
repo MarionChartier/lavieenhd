@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { OracleDuJour } from "@/components/sections/home/OracleDuJour";
 
-export const metadata: Metadata = {
-  title: "Qui suis-je ?",
-  description:
-    "Marion Chartier, Manifesting Generator 2/4, accompagne celles et ceux qui veulent se révéler grâce au Human Design.",
-};
+export const metadata: Metadata = pageMetadata("/qui-je-suis");
 
 const PHOTOS = {
   hero: "/assets/marion-quisuisje-hero.png",

@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { LegalShell } from "@/components/layout/LegalShell";
 
-export const metadata: Metadata = {
-  title: "Politique de confidentialité",
-  description:
-    "Comment tes données personnelles sont collectées, utilisées et protégées sur le site La vie en HD.",
-};
+export const metadata: Metadata = pageMetadata("/confidentialite");
 
 const CONTACT = "hello@marionchartier-lavieenhd.com";
 
