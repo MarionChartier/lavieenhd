@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { EXTERNAL } from "@/lib/links";
 import { Reveal } from "@/components/sections/vente/Reveal";
@@ -13,11 +14,7 @@ import {
   ProcessusSteps,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "SOIN ÉNERGÉTIQUE · Notre rendez-vous mensuel | La vie en HD",
-  description:
-    "Chaque dernier dimanche du mois à 21h, un soin collectif à distance pour ralentir, te recentrer et prendre soin de ton énergie.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/soin-energetique");
 
 /** Bon de commande systeme.io — destination de tous les CTA d’achat. */
 const COMMANDE = EXTERNAL.commande.soinEnergetique;

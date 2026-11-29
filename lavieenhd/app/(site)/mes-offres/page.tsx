@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { OFFRES, type Offre } from "@/lib/content/offres";
 import { HERO, PORTE_SECTIONS, SOIN_TRANSITION } from "@/lib/content/mes-offres";
 import { OffreLandingSection } from "@/components/sections/offres/OffreLandingSection";
@@ -11,11 +12,7 @@ import {
 } from "@/components/sections/offres/Portes";
 import { Testimonials } from "@/components/sections/home/Testimonials";
 
-export const metadata: Metadata = {
-  title: "Mes offres",
-  description:
-    "3 portes pour ouvrir la voie à ce qui te ressemble : ta vie pro, ton business, ton Human Design. Les offres de Marion Chartier.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres");
 
 const offre = (slug: string): Offre => {
   const found = OFFRES.find((o) => o.slug === slug);

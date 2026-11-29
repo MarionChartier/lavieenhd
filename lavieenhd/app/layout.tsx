@@ -6,6 +6,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { Clarity } from "@/components/analytics/Clarity";
 import { CookieBanner } from "@/components/legal/CookieBanner";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { SHARE_IMAGE } from "@/lib/seo";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -61,21 +62,19 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Marion Chartier" }],
   creator: "Marion Chartier",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    url: SITE_URL,
     siteName: SITE_NAME,
     title: `${SITE_NAME} · ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
-    images: [{ url: "/assets/marion_home.png", alt: "Marion Chartier · La vie en HD" }],
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE_NAME} · ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
-    images: ["/assets/marion_home.png"],
+    images: [SHARE_IMAGE.url],
   },
   robots: {
     index: true,

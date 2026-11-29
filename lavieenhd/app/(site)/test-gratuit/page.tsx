@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { CalculateurLayout } from "@/components/sections/CalculateurLayout";
 import { Testimonials } from "@/components/sections/home/Testimonials";
 
-export const metadata: Metadata = {
-  title: "Test HD gratuit",
-  description:
-    "À partir de ta date, ton heure et ton lieu de naissance, génère ton schéma de Human Design complet en quelques secondes, gratuitement.",
-};
+export const metadata: Metadata = pageMetadata("/test-gratuit");
 
 /** Chaque puce : un titre en gras, un paragraphe, puis une phrase en italique. */
 const DECOUVERTES = [

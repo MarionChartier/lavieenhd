@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { PORTE_SECTIONS } from "@/lib/content/mes-offres";
 import type { QuizAccent } from "@/lib/content/quizzes";
 
-export const metadata: Metadata = {
-  title: "Quiz gratuits · La vie en HD",
-  description:
-    "Trois quiz gratuits et ludiques pour mieux te connaître : ton alignement dans ta vie pro, ta façon d'entreprendre et ton lieu de vie/de travail idéal.",
-};
+export const metadata: Metadata = pageMetadata("/quiz");
 
 const ACCENT: Record<
   QuizAccent,

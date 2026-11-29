@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { EXTERNAL } from "@/lib/links";
 import { FaqSection } from "@/components/sections/FaqSection";
@@ -31,11 +32,7 @@ import {
   TemoignageHero,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "BODY Bloom · Le Guide d’Initiation à ton Intelligence Digestive | La vie en HD",
-  description:
-    "Découvre ton Intelligence Digestive en Human Design, et reconnecte-toi à TA façon naturelle de digérer, d’assimiler et de te nourrir.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/body-bloom");
 
 /**
  * Couleur et forme propres à BODY Bloom : un rose poudré, pour le corps et

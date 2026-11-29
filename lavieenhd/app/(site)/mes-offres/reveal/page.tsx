@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import { EXTERNAL } from "@/lib/links";
@@ -29,11 +30,7 @@ import {
   TemoignageHero,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "REVEAL · La Séance Clarté HD Pro - Spécial Business | La vie en HD",
-  description:
-    "Explore ton Business à la lumière de TON Human Design, pour éclairer ce qui te questionne, ce qui coince ou ce que tu veux faire évoluer, et revenir à TA façon unique d’entreprendre.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/reveal");
 
 /** Bon de commande systeme.io — destination de tous les CTA d’achat. */
 const COMMANDE = EXTERNAL.commande.reveal;

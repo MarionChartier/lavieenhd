@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { HomeHero } from "@/components/sections/home/HomeHero";
 import { RedirectionTestHD } from "@/components/sections/home/RedirectionTestHD";
@@ -99,6 +101,8 @@ const HOME_FAQ = [
     ),
   },
 ];
+
+export const metadata: Metadata = pageMetadata("/");
 
 export default function HomePage() {
   return (

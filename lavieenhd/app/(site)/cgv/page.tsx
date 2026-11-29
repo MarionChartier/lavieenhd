@@ -5,15 +5,12 @@
  * chaque changement de texte, et mettre à jour la date « Dernière mise à jour ».
  */
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { EXTERNAL } from "@/lib/links";
 
-export const metadata: Metadata = {
-  title: "Conditions générales de vente",
-  description:
-    "Conditions générales de vente des produits numériques, prestations et accompagnements proposés par Marion Chartier, La vie en HD.",
-};
+export const metadata: Metadata = pageMetadata("/cgv");
 
 const EMAIL = "hello@marionchartier-lavieenhd.com";
 

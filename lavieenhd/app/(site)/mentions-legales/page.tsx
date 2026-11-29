@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { LegalShell } from "@/components/layout/LegalShell";
 
-export const metadata: Metadata = {
-  title: "Mentions légales",
-  description: "Mentions légales du site La vie en HD, édité par Marion Chartier.",
-};
+export const metadata: Metadata = pageMetadata("/mentions-legales");
 
 const linkClass = "underline underline-offset-2 transition-colors hover:text-turquoise";
 

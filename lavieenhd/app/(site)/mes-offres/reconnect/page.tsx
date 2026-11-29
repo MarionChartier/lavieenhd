@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import { EXTERNAL } from "@/lib/links";
@@ -23,11 +24,7 @@ import {
   TemoignageHero,
 } from "@/components/sections/vente/blocks";
 
-export const metadata: Metadata = {
-  title: "RECONNECT · Ton Parcours Guidé de Transformation Professionnelle | La vie en HD",
-  description:
-    "Un parcours guidé de 13 semaines pour te reconnecter à toi, clarifier ta direction et remettre du mouvement vers une vie professionnelle qui te ressemble et qui a du sens pour toi.",
-};
+export const metadata: Metadata = pageMetadata("/mes-offres/reconnect");
 
 /**
  * Couleur et forme propres à RECONNECT : le violet du mot RECONNECT de son
