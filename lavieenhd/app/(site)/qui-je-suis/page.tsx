@@ -691,8 +691,8 @@ export default function QuiJeSuisPage() {
         </div>
       </section>
 
-      {/* SECTION 04ter — ORACLE DU JOUR (après Mes valeurs) */}
-      <section className="bg-paper px-6 pb-20 md:px-20 md:pb-28">
+      {/* SECTION 04ter — ORACLE DU JOUR (après Mes valeurs). Ancre #oracle partagée par Marion. */}
+      <section id="oracle" className="scroll-mt-36 bg-paper px-6 pb-20 md:px-20 md:pb-28">
         <div className="mx-auto max-w-[680px]">
           <div className="text-center">
             <p className="font-display text-[22px] font-light italic leading-snug text-ink-deep md:text-[26px]">
